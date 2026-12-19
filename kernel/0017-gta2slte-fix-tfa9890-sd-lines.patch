@@ -1,0 +1,11 @@
+--- /home/Ducthinh/samsung-t385-postmarketos/kernel/msm8917-samsung-gta2slte.dts	2026-12-12 12:59:45.979531002 +0700
++++ /home/Ducthinh/ubuntu-t385/linux/arch/arm64/boot/dts/qcom/msm8917-samsung-gta2slte.dts	2026-12-13 10:29:49.420126111 +0700
+@@ -1766,7 +1766,7 @@
+ &q6afedai {
+ 	dai@22 {
+ 		reg = <QUATERNARY_MI2S_RX>;
+-		qcom,sd-lines = <1>;
++		qcom,sd-lines = <0>;
+ 	};
+ };
+ 
